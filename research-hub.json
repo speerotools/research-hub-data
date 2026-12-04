@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-03T04:36:43Z",
-  "commit": "53f9ae06dff279f9b83352c4a07cd3be1de5a47e",
+  "version": "2026-12-04T05:43:51Z",
+  "commit": "084f27930be5caf0fdcd615c49120a072267100c",
   "methods": {
     "remote-usability-studies": {
       "name": "Remote Usability Studies",
@@ -2983,7 +2983,6 @@
     "posthog": "posthog",
     "uniform": "uniform",
     "monetate": "monetate",
-    "ab tasty": "ab-tasty",
     "convert": "convert",
     "zoho pagesense": "zoho-pagesense",
     "harness fme": "harness-fme",
@@ -2991,7 +2990,6 @@
     "contentful personalization": "ninetailed-by-contentful",
     "varify.io": "varify",
     "croct": "croct",
-    "mutiny": "mutiny",
     "growthbook": "growthbook",
     "kameleoon": "kameleoon",
     "statsig": "statsig",
