@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04T05:43:51Z",
-  "commit": "084f27930be5caf0fdcd615c49120a072267100c",
+  "version": "2026-12-05T14:00:33Z",
+  "commit": "68f92dac965ff569efa9b26a60c661bba5cd7e79",
   "methods": {
     "remote-usability-studies": {
       "name": "Remote Usability Studies",
@@ -2996,6 +2996,6 @@
     "webflow optimize": "webflow-optimize",
     "compose": "compose",
     "amplitude": "amplitude",
-    "dynamic yield": "dynamic-yield"
+    "mastercard dynamic yield": "dynamic-yield"
   }
 }
