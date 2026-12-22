@@ -36,6 +36,9 @@ Add an AI Agent Walkthrough of real checkout flows, and talk to customers who st
 ### Measure the channel
 Track AI-referred visits and orders in analytics so fixes can be judged on real traffic.
 
+### Checkout permission
+Check where shoppers approve a purchase and when a person must take over. For eligible Shopify orders using ChatGPT dots, shoppers can approve a store, payment method, and spending limit with a reset period in advance. Seeing this option in an audit does not prove an order will complete.
+
 ## Common tools
 
 Tools
@@ -46,5 +49,11 @@ Tools
 
 - [Agentic Commerce Readiness](/research-recipes/agentic-commerce-readiness)
 
+## Go deeper
+
+Go deeper
+
+- [Shopify: ChatGPT agentic storefronts and spend permissions](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt)
+
 Source: https://speero.com/research-methods/agentic-commerce-readiness-audit
-Last updated: 2026-11-05
+Last updated: 2026-12-21

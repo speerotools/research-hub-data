@@ -37,6 +37,9 @@ As with session recordings, it can be beneficial to gather multiple people toget
 ### Tools
 Tools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.
 
+### Traffic segments
+Keep detected agent sessions separate when interpreting human behavior. With Lucky Orange's Discovery add-on, you can ask Shopify Sidekick where to look, then inspect the underlying heatmaps or recordings.
+
 ## Common tools
 
 Tools
@@ -79,5 +82,11 @@ Tools
 
 - [Test Backlog Pre-Screening](/research-recipes/test-backlog-pre-screening)
 
+## Go deeper
+
+Go deeper
+
+- [Lucky Orange Discovery AI in Shopify Sidekick](https://www.luckyorange.com/blog/posts/shopify-sidekick-discovery-ai)
+
 Source: https://speero.com/research-methods/heatmaps
-Last updated: 2026-11-06
+Last updated: 2026-12-21

@@ -23,7 +23,7 @@ Visitors land on the site and can't quickly tell what the product is, who it's f
 Explore. Focus. Validate.
 
 ### Explore
-Capture the value in customers' own words, and map which claims differentiate. Synthetic interviews can pilot the interview guide first, but the words themselves must come from real customers.
+Capture the value in customers' own words, and map which claims differentiate. Synthetic interviews can pilot the interview guide first, but the words themselves must come from real customers. If you're using a survey, a synthetic run can check wording and answer choices before recruiting; it doesn't measure real demand.
 
 - [Synthetic Interviews & Personas](/research-methods/synthetic-interviews-personas)
 
@@ -56,4 +56,4 @@ Go deeper
 - [Work with Speero: test whether your audience understands your messaging](https://speero.com/user-research-services/copy-testing)
 
 Source: https://speero.com/research-recipes/value-prop-messaging
-Last updated: 2026-11-05
+Last updated: 2026-12-21

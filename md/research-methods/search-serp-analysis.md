@@ -22,6 +22,13 @@ Real behavioural data at scale from actual customer queries. Shows demand and co
 
 Intent has to be inferred from queries rather than asked. Rankings move slowly, so validating changes takes time and can be confounded by algorithm updates.
 
+## Practical considerations
+
+Practical considerations
+
+### Coverage
+Check the rank tracker's result depth before interpreting a missing rank as a drop. AI response counts and discoverability scores are separate signals, not visits or evidence of brand awareness.
+
 ## Common tools
 
 Tools
@@ -38,5 +45,11 @@ Tools
 
 - [SEO & Search Intent Research](/research-recipes/seo-search-intent)
 
+## Go deeper
+
+Go deeper
+
+- [Ahrefs: Dashboard AI visibility updates](https://ahrefs.com/blog/new-features/)
+
 Source: https://speero.com/research-methods/search-serp-analysis
-Last updated: 2026-11-06
+Last updated: 2026-12-21

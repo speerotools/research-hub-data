@@ -43,6 +43,9 @@ Reports should say which findings came from people and which came from models.
 ### Model drift
 Outputs shift as the underlying model updates, so re-run rather than reuse old results.
 
+### Questionnaire pilot
+Use a synthetic survey to catch confusing wording or missing choices before recruiting. Even a large synthetic sample is not evidence of real customer preferences.
+
 ## Common tools
 
 Tools
@@ -61,5 +64,11 @@ Tools
 
 - [Value Proposition & Messaging](/research-recipes/value-prop-messaging)
 
+## Go deeper
+
+Go deeper
+
+- [Synthetic Users survey setup](https://www.syntheticusers.com/post/surveys)
+
 Source: https://speero.com/research-methods/synthetic-interviews-personas
-Last updated: 2026-11-05
+Last updated: 2026-12-21

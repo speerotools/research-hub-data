@@ -26,7 +26,7 @@ The explore work reads what the market says unprompted. Social listening and rev
 Explore. Focus. Validate.
 
 ### Explore
-Read what the market says unprompted: conversations, reviews, and demand for the brand by name.
+Read what the market says unprompted: conversations, reviews, and demand for the brand by name. AI mentions can show where the brand appears in generated answers; they don't measure customer awareness or preference.
 
 - [Social Media Listening](/research-methods/social-media-listening)
 
@@ -55,4 +55,4 @@ Go deeper
 - [Buyers hesitate at the point of purchase? Investigate trust and credibility](https://speero.com/research-recipes/trust-credibility)
 
 Source: https://speero.com/research-recipes/brand-perception-tracking
-Last updated: 2026-10-14
+Last updated: 2026-12-21

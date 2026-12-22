@@ -41,6 +41,9 @@ Although strictly speaking, session recordings are a form of digital analytics a
 ### Tools
 Tools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.
 
+### Agent sessions
+Review Clarity’s detected agent recordings separately from human sessions. A person can take over a Muse-attributed session, so don't attribute every action to the agent.
+
 ## Common tools
 
 Tools
@@ -87,5 +90,11 @@ Tools
 
 - [Test Backlog Pre-Screening](/research-recipes/test-backlog-pre-screening)
 
+## Go deeper
+
+Go deeper
+
+- [Microsoft Clarity: detected Muse sessions and recordings](https://clarity.microsoft.com/blog/clarity-muse-agent-detection/)
+
 Source: https://speero.com/research-methods/session-recordings
-Last updated: 2026-11-06
+Last updated: 2026-12-21

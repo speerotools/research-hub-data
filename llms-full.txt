@@ -88,7 +88,7 @@ Audit what AI agents can read and where the brand is missing from customers' que
 - [Search & SERP Analysis](/research-methods/search-serp-analysis)
 
 ### Focus
-See whether an agent can complete a real purchase, and hear from buyers who started in an AI assistant.
+See where an agent needs shopper approval, whether it can complete an authorized purchase, and hear from buyers who started in an AI assistant.
 
 - [AI Agent Walkthrough](/research-methods/ai-agent-walkthrough)
 
@@ -102,7 +102,7 @@ Re-run the audit after fixes and track AI-referred visits and orders.
 - [Analytics Data Analysis](/research-methods/analytics-data-analysis)
 
 Source: https://speero.com/research-recipes/agentic-commerce-readiness
-Last updated: 2026-11-05
+Last updated: 2026-12-21
 
 
 ---
@@ -192,7 +192,7 @@ The explore work reads what the market says unprompted. Social listening and rev
 Explore. Focus. Validate.
 
 ### Explore
-Read what the market says unprompted: conversations, reviews, and demand for the brand by name.
+Read what the market says unprompted: conversations, reviews, and demand for the brand by name. AI mentions can show where the brand appears in generated answers; they don't measure customer awareness or preference.
 
 - [Social Media Listening](/research-methods/social-media-listening)
 
@@ -221,7 +221,7 @@ Go deeper
 - [Buyers hesitate at the point of purchase? Investigate trust and credibility](https://speero.com/research-recipes/trust-credibility)
 
 Source: https://speero.com/research-recipes/brand-perception-tracking
-Last updated: 2026-10-14
+Last updated: 2026-12-21
 
 
 ---
@@ -1323,7 +1323,7 @@ The customers who most need what the business does are searching for it in their
 Explore. Focus. Validate.
 
 ### Explore
-Map which intents the site is absent from and which rankings never earn the click.
+Map which intents the site is absent from and which rankings never earn the click. Keep impressions and clicks from Google AI Overviews and AI Mode separate from on-site sessions and conversions.
 
 - [Search & SERP Analysis](/research-methods/search-serp-analysis)
 
@@ -1348,7 +1348,7 @@ Go deeper
 - [Relevant readers take no next step? Investigate content-to-lead conversion](https://speero.com/research-recipes/content-to-lead)
 
 Source: https://speero.com/research-recipes/seo-search-intent
-Last updated: 2026-10-14
+Last updated: 2026-12-21
 
 
 ---
@@ -1666,7 +1666,7 @@ Visitors land on the site and can't quickly tell what the product is, who it's f
 Explore. Focus. Validate.
 
 ### Explore
-Capture the value in customers' own words, and map which claims differentiate. Synthetic interviews can pilot the interview guide first, but the words themselves must come from real customers.
+Capture the value in customers' own words, and map which claims differentiate. Synthetic interviews can pilot the interview guide first, but the words themselves must come from real customers. If you're using a survey, a synthetic run can check wording and answer choices before recruiting; it doesn't measure real demand.
 
 - [Synthetic Interviews & Personas](/research-methods/synthetic-interviews-personas)
 
@@ -1699,7 +1699,7 @@ Go deeper
 - [Work with Speero: test whether your audience understands your messaging](https://speero.com/user-research-services/copy-testing)
 
 Source: https://speero.com/research-recipes/value-prop-messaging
-Last updated: 2026-11-05
+Last updated: 2026-12-21
 
 
 ---
@@ -1853,6 +1853,9 @@ Add an AI Agent Walkthrough of real checkout flows, and talk to customers who st
 ### Measure the channel
 Track AI-referred visits and orders in analytics so fixes can be judged on real traffic.
 
+### Checkout permission
+Check where shoppers approve a purchase and when a person must take over. For eligible Shopify orders using ChatGPT dots, shoppers can approve a store, payment method, and spending limit with a reset period in advance. Seeing this option in an audit does not prove an order will complete.
+
 ## Common tools
 
 Tools
@@ -1863,8 +1866,14 @@ Tools
 
 - [Agentic Commerce Readiness](/research-recipes/agentic-commerce-readiness)
 
+## Go deeper
+
+Go deeper
+
+- [Shopify: ChatGPT agentic storefronts and spend permissions](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt)
+
 Source: https://speero.com/research-methods/agentic-commerce-readiness-audit
-Last updated: 2026-11-05
+Last updated: 2026-12-21
 
 
 ---
@@ -1972,6 +1981,9 @@ As analytics data is open to interpretation it is important to keep analysis act
 ### Tools
 There are many digital analytics tools available. Chances are the business you work in or with will already use one. Google Analytics (now GA4) is one of the most popular and most well-known tools. The transition from Universal Analytics to GA4 happened in 2023 which significantly changed the way GA works.
 
+### AI discovery
+Use the linked Search Console report for Google AI Overviews and AI Mode impressions, clicks and CTR. Use GA4 engagement and conversion events to study what visitors do on the site. Amplitude Wave can suggest opportunities from connected evidence; treat suggestions as hypotheses to check.
+
 ## Common tools
 
 Tools
@@ -2042,8 +2054,12 @@ Go deeper
 
 - [Speero GA4 audit tool](https://ga4audit.speero.com/)
 
+- [GA4 linked Search Console report](https://support.google.com/analytics/answer/10737381?hl=en)
+
+- [Amplitude Wave access and workflow](https://www.amplitude.com/docs/wave)
+
 Source: https://speero.com/research-methods/analytics-data-analysis
-Last updated: 2026-11-06
+Last updated: 2026-12-21
 
 
 ---
@@ -2742,6 +2758,9 @@ As with session recordings, it can be beneficial to gather multiple people toget
 ### Tools
 Tools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.
 
+### Traffic segments
+Keep detected agent sessions separate when interpreting human behavior. With Lucky Orange's Discovery add-on, you can ask Shopify Sidekick where to look, then inspect the underlying heatmaps or recordings.
+
 ## Common tools
 
 Tools
@@ -2784,8 +2803,14 @@ Tools
 
 - [Test Backlog Pre-Screening](/research-recipes/test-backlog-pre-screening)
 
+## Go deeper
+
+Go deeper
+
+- [Lucky Orange Discovery AI in Shopify Sidekick](https://www.luckyorange.com/blog/posts/shopify-sidekick-discovery-ai)
+
 Source: https://speero.com/research-methods/heatmaps
-Last updated: 2026-11-06
+Last updated: 2026-12-21
 
 
 ---
@@ -3562,6 +3587,13 @@ Real behavioural data at scale from actual customer queries. Shows demand and co
 
 Intent has to be inferred from queries rather than asked. Rankings move slowly, so validating changes takes time and can be confounded by algorithm updates.
 
+## Practical considerations
+
+Practical considerations
+
+### Coverage
+Check the rank tracker's result depth before interpreting a missing rank as a drop. AI response counts and discoverability scores are separate signals, not visits or evidence of brand awareness.
+
 ## Common tools
 
 Tools
@@ -3578,8 +3610,14 @@ Tools
 
 - [SEO & Search Intent Research](/research-recipes/seo-search-intent)
 
+## Go deeper
+
+Go deeper
+
+- [Ahrefs: Dashboard AI visibility updates](https://ahrefs.com/blog/new-features/)
+
 Source: https://speero.com/research-methods/search-serp-analysis
-Last updated: 2026-11-06
+Last updated: 2026-12-21
 
 
 ---
@@ -3627,6 +3665,9 @@ Although strictly speaking, session recordings are a form of digital analytics a
 ### Tools
 Tools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.
 
+### Agent sessions
+Review Clarity’s detected agent recordings separately from human sessions. A person can take over a Muse-attributed session, so don't attribute every action to the agent.
+
 ## Common tools
 
 Tools
@@ -3673,8 +3714,14 @@ Tools
 
 - [Test Backlog Pre-Screening](/research-recipes/test-backlog-pre-screening)
 
+## Go deeper
+
+Go deeper
+
+- [Microsoft Clarity: detected Muse sessions and recordings](https://clarity.microsoft.com/blog/clarity-muse-agent-detection/)
+
 Source: https://speero.com/research-methods/session-recordings
-Last updated: 2026-11-06
+Last updated: 2026-12-21
 
 
 ---
@@ -3780,6 +3827,9 @@ Reports should say which findings came from people and which came from models.
 ### Model drift
 Outputs shift as the underlying model updates, so re-run rather than reuse old results.
 
+### Questionnaire pilot
+Use a synthetic survey to catch confusing wording or missing choices before recruiting. Even a large synthetic sample is not evidence of real customer preferences.
+
 ## Common tools
 
 Tools
@@ -3798,8 +3848,14 @@ Tools
 
 - [Value Proposition & Messaging](/research-recipes/value-prop-messaging)
 
+## Go deeper
+
+Go deeper
+
+- [Synthetic Users survey setup](https://www.syntheticusers.com/post/surveys)
+
 Source: https://speero.com/research-methods/synthetic-interviews-personas
-Last updated: 2026-11-05
+Last updated: 2026-12-21
 
 
 ---
@@ -3918,8 +3974,10 @@ Tools
 
 - [Expected Parrot](https://www.expectedparrot.com)
 
+- [Synthetic Users](https://www.syntheticusers.com)
+
 Source: https://speero.com/research-methods/synthetic-survey-panel
-Last updated: 2026-11-05
+Last updated: 2026-12-21
 
 
 ---

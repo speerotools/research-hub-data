@@ -48,5 +48,7 @@ Tools
 
 - [Expected Parrot](https://www.expectedparrot.com)
 
+- [Synthetic Users](https://www.syntheticusers.com)
+
 Source: https://speero.com/research-methods/synthetic-survey-panel
-Last updated: 2026-11-05
+Last updated: 2026-12-21

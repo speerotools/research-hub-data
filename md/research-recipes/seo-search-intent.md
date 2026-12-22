@@ -23,7 +23,7 @@ The customers who most need what the business does are searching for it in their
 Explore. Focus. Validate.
 
 ### Explore
-Map which intents the site is absent from and which rankings never earn the click.
+Map which intents the site is absent from and which rankings never earn the click. Keep impressions and clicks from Google AI Overviews and AI Mode separate from on-site sessions and conversions.
 
 - [Search & SERP Analysis](/research-methods/search-serp-analysis)
 
@@ -48,4 +48,4 @@ Go deeper
 - [Relevant readers take no next step? Investigate content-to-lead conversion](https://speero.com/research-recipes/content-to-lead)
 
 Source: https://speero.com/research-recipes/seo-search-intent
-Last updated: 2026-10-14
+Last updated: 2026-12-21

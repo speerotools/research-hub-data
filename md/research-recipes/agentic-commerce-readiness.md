@@ -34,7 +34,7 @@ Audit what AI agents can read and where the brand is missing from customers' que
 - [Search & SERP Analysis](/research-methods/search-serp-analysis)
 
 ### Focus
-See whether an agent can complete a real purchase, and hear from buyers who started in an AI assistant.
+See where an agent needs shopper approval, whether it can complete an authorized purchase, and hear from buyers who started in an AI assistant.
 
 - [AI Agent Walkthrough](/research-methods/ai-agent-walkthrough)
 
@@ -48,4 +48,4 @@ Re-run the audit after fixes and track AI-referred visits and orders.
 - [Analytics Data Analysis](/research-methods/analytics-data-analysis)
 
 Source: https://speero.com/research-recipes/agentic-commerce-readiness
-Last updated: 2026-11-05
+Last updated: 2026-12-21

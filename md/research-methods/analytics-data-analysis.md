@@ -38,6 +38,9 @@ As analytics data is open to interpretation it is important to keep analysis act
 ### Tools
 There are many digital analytics tools available. Chances are the business you work in or with will already use one. Google Analytics (now GA4) is one of the most popular and most well-known tools. The transition from Universal Analytics to GA4 happened in 2023 which significantly changed the way GA works.
 
+### AI discovery
+Use the linked Search Console report for Google AI Overviews and AI Mode impressions, clicks and CTR. Use GA4 engagement and conversion events to study what visitors do on the site. Amplitude Wave can suggest opportunities from connected evidence; treat suggestions as hypotheses to check.
+
 ## Common tools
 
 Tools
@@ -108,5 +111,9 @@ Go deeper
 
 - [Speero GA4 audit tool](https://ga4audit.speero.com/)
 
+- [GA4 linked Search Console report](https://support.google.com/analytics/answer/10737381?hl=en)
+
+- [Amplitude Wave access and workflow](https://www.amplitude.com/docs/wave)
+
 Source: https://speero.com/research-methods/analytics-data-analysis
-Last updated: 2026-11-06
+Last updated: 2026-12-21

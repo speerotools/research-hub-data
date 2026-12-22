@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-21T12:37:24Z",
-  "commit": "2b516eada0f5f55c37fb353c8495b88d679dadb0",
+  "version": "2026-12-22T12:25:47Z",
+  "commit": "44c14fd9070cc98c02042fd1c1c1acbc35b7dcbd",
   "methods": {
     "remote-usability-studies": {
       "name": "Remote Usability Studies",
@@ -189,9 +189,14 @@
       "use": "Session recordings can provide you with insight into real user's on-site behaviour which can help you identify areas of friction, frustration or barriers to conversion. \n\nObserving session recordings can be beneficial for gathering an overall understanding of how users are interacting with your website, as well as digging into interactions with specific pages or elements. \n\nSession recordings can also be used to watch users interacting with any live experiments. This can be beneficial from a QA and an analysis perspective.",
       "pros": "Observe real user behaviour with no research bias; users don't specifically know they are being recorded. \n\nHelps bring other data such as digital analytics numbers \"to life\", by providing a more visual representation of the data. For example, Analytics might show a high exit rate from the basket page, session recordings can help explain why this is happening by showing users interacting with the basket (and potentially experiencing issues).",
       "cons": "Session recordings are open to interpretation, since there's a lack of explanation of the behaviour. You may see someone doing something, but you won't necessarily know why they are doing that (and you can't ask them). \n\nSession recording analysis can be time-consuming, since you have to manually watch the recordings. There are ways to reduce this, such as speeding up recordings, skipping periods of inactivity and using filters to ensure you only watch the recordings that are most relevant to your research needs.",
-      "considerations": "Analysis & Interpretation\nThe primary consideration with session recording analysis is how to approach the analysis part. Typically one person within a team would watch either a set number of recordings or spend a set amount of time watching recordings. Although multiple people could also conduct this activity, perhaps focusing on different pages, elements or user type. It is important to establish a strategy for tagging and note-taking that is used consistently to support analysis and prevent insights from getting lost or diluted. \n\nFor example, say you're watching 100 recordings. You might see some behaviours in the first 5 recordings that don't appear to be particularly interesting, but after 80 recordings you see that this behaviour actually happened in the large majority of sessions you've watched. This is why it is important to tag all behaviours from the beginning (within reason). \n\nIt can be beneficial to gather multiple people together for analysis and interpretation of behaviours. Once you've watched and tagged multiple recordings, get together with your team to share what you found and hypothesise about why this behaviour might be happening. Since there is no way of knowing the truth at this stage, it can help to have multiple points of view. \n\nQualitative vs. Quantitative\nAlthough strictly speaking, session recordings are a form of digital analytics and therefore quantitative in nature, given the time involved in watching individual sessions in order to truly pull quantitative data from this method, you can think of session recordings as qualitative and heatmaps as their quantitative counterpart. In a similar way to surveys being useful for gathering large quantities of data, and interviews being effective for gathering a smaller, but higher quality of insight. \n\nTools\nTools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.",
-      "resources": [],
-      "updated": "2026-11-06",
+      "considerations": "Analysis & Interpretation\nThe primary consideration with session recording analysis is how to approach the analysis part. Typically one person within a team would watch either a set number of recordings or spend a set amount of time watching recordings. Although multiple people could also conduct this activity, perhaps focusing on different pages, elements or user type. It is important to establish a strategy for tagging and note-taking that is used consistently to support analysis and prevent insights from getting lost or diluted. \n\nFor example, say you're watching 100 recordings. You might see some behaviours in the first 5 recordings that don't appear to be particularly interesting, but after 80 recordings you see that this behaviour actually happened in the large majority of sessions you've watched. This is why it is important to tag all behaviours from the beginning (within reason). \n\nIt can be beneficial to gather multiple people together for analysis and interpretation of behaviours. Once you've watched and tagged multiple recordings, get together with your team to share what you found and hypothesise about why this behaviour might be happening. Since there is no way of knowing the truth at this stage, it can help to have multiple points of view. \n\nQualitative vs. Quantitative\nAlthough strictly speaking, session recordings are a form of digital analytics and therefore quantitative in nature, given the time involved in watching individual sessions in order to truly pull quantitative data from this method, you can think of session recordings as qualitative and heatmaps as their quantitative counterpart. In a similar way to surveys being useful for gathering large quantities of data, and interviews being effective for gathering a smaller, but higher quality of insight. \n\nTools\nTools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.\n\nAgent sessions\nReview Clarity’s detected agent recordings separately from human sessions. A person can take over a Muse-attributed session, so don't attribute every action to the agent.",
+      "resources": [
+        [
+          "Microsoft Clarity: detected Muse sessions and recordings",
+          "https://clarity.microsoft.com/blog/clarity-muse-agent-detection/"
+        ]
+      ],
+      "updated": "2026-12-21",
       "rid": "recuDR87ohVBCydHz"
     },
     "heatmaps": {
@@ -224,9 +229,14 @@
       "use": "Visualise how users behave on specific pages on the website. Understand which elements on the page are drawing users attention and which are being missed. Dig deeper into friction points / engagement with specific pages/elements.\n\nHeatmap analysis can be beneficial for gathering an overall understanding of how users are interacting with your website, as well as digging into interactions with specific pages or elements. \n\nHeatmaps can also be used to compare on-page behaviour between different variations of an experiment, which can be beneficial from an analysis perspective.",
       "pros": "Visualise real on-page behaviour with no research bias; users don't specifically know they are being recorded. \n\nHelps bring other data such as digital analytics numbers \"to life\", by providing a more visual representation of the data. For example, Analytics might show a high exit rate from the basket page, session recordings can help explain why this is happening by showing users interacting with the basket (and potentially experiencing issues). \n\nHeatmaps are an amalgamation of group behaviour, e.g. they represent trends from a large sample of users. As such, you can analyse large scale user behaviour relatively easily.",
       "cons": "Heat maps are open to interpretation, since there's a lack of explanation of the behaviour. You may see high or low engagement with a specific element, but you won't necessarily know why there is high or low engagement. \n\nHeat maps can be prone to technical issues. It's important to be aware of the types of issues that can occur, for example, usually the tool will take a screenshot of the page from the sample user and then overlay the data which represents 100s or 1000s of users on that screenshot. That screenshot may not be representative of exactly what every user sees. Dynamic elements can also cause technical issues with heat maps; e.g. you may see high engagement on the main homepage banner, but this could actually represent engagement with the main navigation drop-downs. It's important not to take everything you see as 100% truth, if you see something unusual or that you can't explain, it may be indicative of a technical issue that should be investigated.",
-      "considerations": "Analysis & Interpretation\nAs with session recordings, it can be beneficial to gather multiple people together for analysis and interpretation of heatmaps to hypothesise about why this behaviour might be happening. Since there is no way of knowing the truth at this stage, it can help to have multiple points of view. \n\nTools\nTools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.",
-      "resources": [],
-      "updated": "2026-11-06",
+      "considerations": "Analysis & Interpretation\nAs with session recordings, it can be beneficial to gather multiple people together for analysis and interpretation of heatmaps to hypothesise about why this behaviour might be happening. Since there is no way of knowing the truth at this stage, it can help to have multiple points of view. \n\nTools\nTools include Hotjar, Content Square, Full Story and Microsoft Clarity. These tools have a very wide range of price points, typically Hotjar was the tool of choice due to it's reasonable price point, but this has increased in price more recently. Microsoft Clarity offers a free solution.\n\nTraffic segments\nKeep detected agent sessions separate when interpreting human behavior. With Lucky Orange's Discovery add-on, you can ask Shopify Sidekick where to look, then inspect the underlying heatmaps or recordings.",
+      "resources": [
+        [
+          "Lucky Orange Discovery AI in Shopify Sidekick",
+          "https://www.luckyorange.com/blog/posts/shopify-sidekick-discovery-ai"
+        ]
+      ],
+      "updated": "2026-12-21",
       "rid": "recws2eB0fo4wzaJv"
     },
     "analytics-data-analysis": {
@@ -257,7 +267,7 @@
       "use": "Understand overall on-site user behaviour with high levels of certainty (assuming no sampling) and the differences across key segments. \n\nDig deeper into the performance and / or impact of a specific page, element, or area of the website.",
       "pros": "Analytics data is one of the most robust sources of data you can use to help you understand on-site engagement, interaction, and user behaviour. This is because this data is based on real user behaviour, without research bias, at a large scale.",
       "cons": "Sampling issues can reduce the accuracy of your data, which can result in drawing false assumptions, making decisions based on flawed data, etc.\n\nAnalytics data will tell you what is happening on your site, but not why. As with session recordings and heatmaps, the data is also open to interpretation. \n\nRobust analytics data analysis is a skill. It can easily be misunderstood or misinterpreted.",
-      "considerations": "Configuration\nEffective analytics data analysis is reliant on a robust tool configuration, ensuring the data you're looking at is accurate. Effective set up can be complex and requires in-depth tool knowledge, ideally from a developer or from someone with experience in setting up analytics tools. \n\nAnalysis\nAs analytics data is open to interpretation it is important to keep analysis actionable. At times it is relevant to simply point out facts, e.g. x% of data comes from mobile devices. But from an optimisation perspective, we should be considering the \"so what?\", e.g. what does this tell us, what opportunities does this present, etc? \n\nTools\nThere are many digital analytics tools available. Chances are the business you work in or with will already use one. Google Analytics (now GA4) is one of the most popular and most well-known tools. The transition from Universal Analytics to GA4 happened in 2023 which significantly changed the way GA works.",
+      "considerations": "Configuration\nEffective analytics data analysis is reliant on a robust tool configuration, ensuring the data you're looking at is accurate. Effective set up can be complex and requires in-depth tool knowledge, ideally from a developer or from someone with experience in setting up analytics tools. \n\nAnalysis\nAs analytics data is open to interpretation it is important to keep analysis actionable. At times it is relevant to simply point out facts, e.g. x% of data comes from mobile devices. But from an optimisation perspective, we should be considering the \"so what?\", e.g. what does this tell us, what opportunities does this present, etc? \n\nTools\nThere are many digital analytics tools available. Chances are the business you work in or with will already use one. Google Analytics (now GA4) is one of the most popular and most well-known tools. The transition from Universal Analytics to GA4 happened in 2023 which significantly changed the way GA works.\n\nAI discovery\nUse the linked Search Console report for Google AI Overviews and AI Mode impressions, clicks and CTR. Use GA4 engagement and conversion events to study what visitors do on the site. Amplitude Wave can suggest opportunities from connected evidence; treat suggestions as hypotheses to check.",
       "resources": [
         [
           "How to find optimization opportunities in analytics data",
@@ -274,9 +284,17 @@
         [
           "Speero GA4 audit tool",
           "https://ga4audit.speero.com/"
+        ],
+        [
+          "GA4 linked Search Console report",
+          "https://support.google.com/analytics/answer/10737381?hl=en"
+        ],
+        [
+          "Amplitude Wave access and workflow",
+          "https://www.amplitude.com/docs/wave"
         ]
       ],
-      "updated": "2026-11-06",
+      "updated": "2026-12-21",
       "rid": "recrZtNf7N6DrLPSq"
     },
     "sales-customer-service-interviews": {
@@ -849,9 +867,14 @@
       "use": "Grow qualified organic traffic, close the gap between customer search language and site language, prioritise content investment by intent, and connect organic acquisition to on-site optimisation. Track branded search demand as a behavioural indicator of brand awareness, before and after brand-level changes.",
       "pros": "Real behavioural data at scale from actual customer queries. Shows demand and competitive position without spending on a panel or media.",
       "cons": "Intent has to be inferred from queries rather than asked. Rankings move slowly, so validating changes takes time and can be confounded by algorithm updates.",
-      "considerations": "",
-      "resources": [],
-      "updated": "2026-11-06",
+      "considerations": "Coverage\nCheck the rank tracker's result depth before interpreting a missing rank as a drop. AI response counts and discoverability scores are separate signals, not visits or evidence of brand awareness.",
+      "resources": [
+        [
+          "Ahrefs: Dashboard AI visibility updates",
+          "https://ahrefs.com/blog/new-features/"
+        ]
+      ],
+      "updated": "2026-12-21",
       "rid": "recb0TT1pZETP0uFO"
     },
     "win-loss-interviews": {
@@ -987,9 +1010,14 @@
       "use": "Pilot an interview guide or survey before real fieldwork, and catch confusing or leading questions.\nOrient quickly in an unfamiliar audience or category before planning real research.\nGenerate a long list of possible objections and motivations to probe with real customers.\nStress-test draft copy for unclear claims and jargon ahead of a real copy test.",
       "pros": "Results come back in minutes, with no recruiting, scheduling or incentives.\n\nCheap enough to run many times, so a guide or concept can be iterated before real people see it.\n\nPersonas grounded in your own interviews and data perform better than demographic prompts.",
       "cons": "Answers bunch around the most common response and drop the unusual ones. NN/g calls this mode collapse, and it means synthetic interviews miss the long tail that real research is often looking for.\n\nSynthetic personas tend to be agreeable and positive, so they flatter concepts that real users would question.\n\nThey are weakest for niche, non-Western or minority audiences, for emotional and habit-driven behaviour, and for anything genuinely new.\n\nNo real customer is studied, so this is not user research and cannot validate a decision.",
-      "considerations": "Pair it\nAlways follow with Customer Interviews, a Customer Survey or Copy Testing with real people, aimed at confirming or killing what the synthetic run suggested.\n\nCustomer language\nNever take customer wording from synthetic personas for copy, keywords or labels. Use their output to shape questions, then take the words from real customers.\n\nLabel it\nReports should say which findings came from people and which came from models.\n\nModel drift\nOutputs shift as the underlying model updates, so re-run rather than reuse old results.",
-      "resources": [],
-      "updated": "2026-11-05",
+      "considerations": "Pair it\nAlways follow with Customer Interviews, a Customer Survey or Copy Testing with real people, aimed at confirming or killing what the synthetic run suggested.\n\nCustomer language\nNever take customer wording from synthetic personas for copy, keywords or labels. Use their output to shape questions, then take the words from real customers.\n\nLabel it\nReports should say which findings came from people and which came from models.\n\nModel drift\nOutputs shift as the underlying model updates, so re-run rather than reuse old results.\n\nQuestionnaire pilot\nUse a synthetic survey to catch confusing wording or missing choices before recruiting. Even a large synthetic sample is not evidence of real customer preferences.",
+      "resources": [
+        [
+          "Synthetic Users survey setup",
+          "https://www.syntheticusers.com/post/surveys"
+        ]
+      ],
+      "updated": "2026-12-21",
       "rid": "rec2fo3jvS1z6T5Ww"
     },
     "synthetic-survey-panel": {
@@ -1008,7 +1036,8 @@
       "evidenceSource": "Synthetic",
       "tools": [
         "Qualtrics Synthetic Panels",
-        "Expected Parrot"
+        "Expected Parrot",
+        "Synthetic Users"
       ],
       "related": "customer-survey",
       "desc": "Running a survey or concept test on a simulated panel of respondents instead of real people. Some panels are prompted general models, others are trained or calibrated on real survey data. Results can suggest which options rank higher, but they cannot measure real levels of interest or intent.",
@@ -1017,7 +1046,7 @@
       "cons": "Averages can look plausible while the spread of answers is far too narrow, and subgroup results get pulled toward the middle.\n\nAbsolute numbers such as purchase intent, satisfaction or usability scores are often inflated.\n\nRelationships between questions and driver analysis can come out wrong, so it is unsafe for segmentation or causal claims.\n\nVendors report accuracy in different, mostly undefined ways, so their figures cannot be compared.",
       "considerations": "Pair it\nAny option that survives the synthetic screen goes to a real Customer Survey, Brand Perception Survey or Copy Testing before a decision is made.\n\nRead the order, not the size\nTrust which option ranks higher more than how big the gap looks. Never use synthetic results for sample size or power calculations.\n\nVendor claims\nAsk vendors how accuracy was measured, on how many studies, and whether the comparison data was held out. ESOMAR's 20 Questions for AI buyers is a useful checklist.",
       "resources": [],
-      "updated": "2026-11-05",
+      "updated": "2026-12-21",
       "rid": "recm7FYlDIasdkpvd"
     },
     "synthetic-shopper-simulation": {
@@ -1129,9 +1158,14 @@
       "use": "Find out whether AI assistants can see accurate prices, stock, shipping and returns information.\nSpot gaps in structured product data that keep products out of AI recommendations.\nSet a baseline before fixes, then re-run it to track progress.",
       "pros": "Free scanning tools make a first pass quick and cheap.\n\nIssues found are usually concrete and fixable, such as missing schema or unclear policies.\n\nCovers a fast-growing channel that most research methods ignore.",
       "cons": "Most readiness tools are static scanners, so a good score doesn't prove a real agent can complete a purchase.\n\nAI assistants change often, so results date quickly.\n\nIt measures the site's readiness, not how customers actually use AI assistants to shop.",
-      "considerations": "Pair it\nAdd an AI Agent Walkthrough of real checkout flows, and talk to customers who started their search in an AI assistant.\n\nMeasure the channel\nTrack AI-referred visits and orders in analytics so fixes can be judged on real traffic.",
-      "resources": [],
-      "updated": "2026-11-05",
+      "considerations": "Pair it\nAdd an AI Agent Walkthrough of real checkout flows, and talk to customers who started their search in an AI assistant.\n\nMeasure the channel\nTrack AI-referred visits and orders in analytics so fixes can be judged on real traffic.\n\nCheckout permission\nCheck where shoppers approve a purchase and when a person must take over. For eligible Shopify orders using ChatGPT dots, shoppers can approve a store, payment method, and spending limit with a reset period in advance. Seeing this option in an audit does not prove an order will complete.",
+      "resources": [
+        [
+          "Shopify: ChatGPT agentic storefronts and spend permissions",
+          "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt"
+        ]
+      ],
+      "updated": "2026-12-21",
       "rid": "recfec65KtSaM8zFw"
     },
     "market-thesis-stress-test": {
@@ -1662,7 +1696,7 @@
       "stages": [
         [
           "Explore",
-          "Capture the value in customers' own words, and map which claims differentiate. Synthetic interviews can pilot the interview guide first, but the words themselves must come from real customers.",
+          "Capture the value in customers' own words, and map which claims differentiate. Synthetic interviews can pilot the interview guide first, but the words themselves must come from real customers. If you're using a survey, a synthetic run can check wording and answer choices before recruiting; it doesn't measure real demand.",
           [
             "synthetic-interviews-personas",
             "customer-interviews",
@@ -1700,7 +1734,7 @@
           "https://speero.com/user-research-services/copy-testing"
         ]
       ],
-      "updated": "2026-11-05",
+      "updated": "2026-12-21",
       "rid": "reciJbRnBp3gjw2fo"
     },
     "mobile-experience": {
@@ -2266,7 +2300,7 @@
       "stages": [
         [
           "Explore",
-          "Map which intents the site is absent from and which rankings never earn the click.",
+          "Map which intents the site is absent from and which rankings never earn the click. Keep impressions and clicks from Google AI Overviews and AI Mode separate from on-site sessions and conversions.",
           [
             "search-serp-analysis",
             "analytics-data-analysis"
@@ -2294,7 +2328,7 @@
           "https://speero.com/research-recipes/content-to-lead"
         ]
       ],
-      "updated": "2026-10-14",
+      "updated": "2026-12-21",
       "rid": "recN5R6t7WewlK0ny"
     },
     "involuntary-churn": {
@@ -2471,7 +2505,7 @@
       "stages": [
         [
           "Explore",
-          "Read what the market says unprompted: conversations, reviews, and demand for the brand by name.",
+          "Read what the market says unprompted: conversations, reviews, and demand for the brand by name. AI mentions can show where the brand appears in generated answers; they don't measure customer awareness or preference.",
           [
             "social-media-listening",
             "online-review-analysis",
@@ -2501,7 +2535,7 @@
           "https://speero.com/research-recipes/trust-credibility"
         ]
       ],
-      "updated": "2026-10-14",
+      "updated": "2026-12-21",
       "rid": "recyqrVFNx1nEK8OB"
     },
     "test-backlog-pre-screening": {
@@ -2574,7 +2608,7 @@
         ],
         [
           "Focus",
-          "See whether an agent can complete a real purchase, and hear from buyers who started in an AI assistant.",
+          "See where an agent needs shopper approval, whether it can complete an authorized purchase, and hear from buyers who started in an AI assistant.",
           [
             "ai-agent-walkthrough",
             "customer-interviews"
@@ -2590,7 +2624,7 @@
         ]
       ],
       "resources": [],
-      "updated": "2026-11-05",
+      "updated": "2026-12-21",
       "rid": "rec2G0Z1zmPlQMq7U",
       "new": true
     },
@@ -2691,7 +2725,7 @@
     "Lucky Orange": {
       "cat": "Behaviour Analytics",
       "url": "https://www.luckyorange.com",
-      "desc": "Affordable heatmaps, session recordings and live chat aimed at smaller sites."
+      "desc": "Affordable heatmaps, session recordings and live chat aimed at smaller sites. With the Discovery add-on, Shopify merchants can query Lucky Orange data through Sidekick in Shopify admin."
     },
     "Zoom": {
       "cat": "Video Conferencing",
@@ -2701,7 +2735,7 @@
     "Google Analytics": {
       "cat": "Analytics",
       "url": "https://marketingplatform.google.com/about/analytics/",
-      "desc": "Google's web and app analytics platform (GA4), with a free tier and paid GA360."
+      "desc": "Google's web and app analytics platform (GA4), with a free tier and paid GA360. A linked Search Console property adds Google Search AI Overviews and AI Mode impressions, clicks and CTR."
     },
     "Adobe Analytics": {
       "cat": "Analytics",
@@ -2736,7 +2770,7 @@
     "Microsoft Clarity": {
       "cat": "Behaviour Analytics",
       "url": "https://clarity.microsoft.com",
-      "desc": "Free heatmap and session recording tool from Microsoft, including rage-click and dead-click signals."
+      "desc": "Free heatmap and session recording tool from Microsoft, including rage-click and dead-click signals. Agent Activity shows detected Meta Muse sessions and their recordings when Muse identifies itself."
     },
     "Full Story": {
       "cat": "Behaviour Analytics",
@@ -2781,7 +2815,7 @@
     "Amplitude": {
       "cat": "Analytics",
       "url": "https://amplitude.com",
-      "desc": "Product analytics platform for behavioural, funnel, retention and cohort analysis."
+      "desc": "Product analytics platform for behavioural, funnel, retention and cohort analysis. Wave uses connected product analytics, session recordings and feedback to suggest opportunities and prepare plans for review and coding-agent handoff."
     },
     "Userback.io": {
       "cat": "Voice of Customer & Feedback",
@@ -2811,7 +2845,7 @@
     "Ahrefs": {
       "cat": "Analytics",
       "url": "https://ahrefs.com",
-      "desc": "SEO platform covering rankings, keywords, backlinks and competitor search visibility."
+      "desc": "SEO platform covering rankings, keywords, backlinks and competitor search visibility. Its Dashboard shows AI response counts for projects and competitors, plus an AI Discoverability Score based on Site Audit checks."
     },
     "Brandwatch": {
       "cat": "Voice of Customer & Feedback",
@@ -2831,7 +2865,7 @@
     "Synthetic Users": {
       "cat": "Synthetic Research",
       "url": "https://www.syntheticusers.com",
-      "desc": "Runs synthetic interviews from an audience definition and topic guide, optionally grounded in your own data."
+      "desc": "Runs synthetic interviews from an audience definition and topic guide, optionally grounded in your own data. It also runs surveys with up to 10,000 synthetic participants; Iris can build a survey from an existing questionnaire."
     },
     "Ask Rally": {
       "cat": "Synthetic Research",
